@@ -1,0 +1,30 @@
+# ===== 安全：真实配置与凭据绝不入库 =====
+# 注意：Git 的 # 注释只能写在行首，行尾 # 会被当成文件名的一部分
+hosts.json
+secrets/*.pwd
+secrets/*
+!secrets/.gitkeep
+*.ppk
+*_id_ed25519
+*.pem
+*.key
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== 编辑器 / 系统 =====
+.idea/
+.openidea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ===== 日志 / 临时 =====
+*.log
+*.tmp

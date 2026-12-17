@@ -1,0 +1,9 @@
+# 核心（CLI / 所有入口都依赖）
+paramiko>=3.4
+
+# MCP Server 入口 sshx_mcp.py 所需（兼容 1.x 与 2.x）
+mcp>=1.0
+
+# HTTP Server 入口 sshx_http.py 所需
+fastapi>=0.110
+uvicorn>=0.29

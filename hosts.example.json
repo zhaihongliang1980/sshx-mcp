@@ -1,0 +1,46 @@
+{
+  "_comment": "主机清单模板。使用方法：复制为 hosts.json 后按实际主机填写。密钥只写文件路径，密码只写 pwfile 相对路径，绝不把密钥内容或明文密码写进本文件。本文件可入库，hosts.json 不可入库（见 .gitignore）。",
+  "defaults": {
+    "timeout": 20,
+    "port": 22
+  },
+  "hosts": {
+    "web1": {
+      "host": "192.0.2.11",
+      "port": 22,
+      "user": "deploy",
+      "auth": {
+        "type": "key",
+        "keyfile": "~/.ssh/id_ed25519"
+      },
+      "hostkey": "",
+      "defaultCwd": "/home/deploy",
+      "readOnly": false,
+      "tags": ["web", "staging"]
+    },
+    "db-prod": {
+      "host": "192.0.2.21",
+      "port": 22,
+      "user": "root",
+      "auth": {
+        "type": "key",
+        "keyfile": "~/.ssh/prod_id_ed25519"
+      },
+      "hostkey": "SHA256:<首次连接后抓真实指纹填入>",
+      "readOnly": true,
+      "tags": ["production", "database"]
+    },
+    "legacy": {
+      "host": "192.0.2.31",
+      "port": 22,
+      "user": "admin",
+      "auth": {
+        "type": "password",
+        "pwfile": "secrets/legacy.pwd"
+      },
+      "hostkey": "",
+      "readOnly": false,
+      "tags": ["legacy"]
+    }
+  }
+}
