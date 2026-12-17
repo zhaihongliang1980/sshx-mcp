@@ -1,5 +1,7 @@
 # sshx-mcp
 
+> 简体中文 | [English](README_EN.md)
+
 [![Gitee](https://img.shields.io/badge/Gitee-sshx--mcp-orange?style=flat-square)](https://gitee.com/125765308/sshx-mcp) [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE) [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square)](https://www.python.org/)
 
 **让 AI 安心、简单地用 SSH。** 一个后端、三个入口（CLI / MCP / HTTP），把 SSH 连接的凭据管理、持久会话、批量编排、超时与编码问题一次解决。
